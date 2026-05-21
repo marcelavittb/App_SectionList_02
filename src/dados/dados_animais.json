@@ -1,0 +1,24 @@
+[
+  {
+    "title": "Mamíferos",
+    "data": [
+      { "id": "1", "nome": "Leão" },
+      { "id": "2", "nome": "Elefante" },
+      { "id": "3", "nome": "Lobo" }
+    ]
+  },
+  {
+    "title": "Aves",
+    "data": [
+      { "id": "4", "nome": "Arara" },
+      { "id": "5", "nome": "Águia" }
+    ]
+  },
+  {
+    "title": "Aquáticos",
+    "data": [
+      { "id": "6", "nome": "Golfinho" },
+      { "id": "7", "nome": "Tubarão" }
+    ]
+  }
+]
